@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- KIKSMA logo: cyan play triangle + green waveform bars on transparent -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+    <!-- play triangle -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M60,40 L110,80 L60,120 Z" />
+    <!-- waveform bars -->
+    <path android:fillColor="#22C55E" android:pathData="M24,72 L30,72 L30,88 L24,88 Z" />
+    <path android:fillColor="#22C55E" android:pathData="M36,64 L42,64 L42,96 L36,96 Z" />
+    <path android:fillColor="#22C55E" android:pathData="M48,56 L54,56 L54,104 L48,104 Z" />
+    <path android:fillColor="#22C55E" android:pathData="M118,56 L124,56 L124,104 L118,104 Z" />
+    <path android:fillColor="#22C55E" android:pathData="M130,64 L136,64 L136,96 L130,96 Z" />
+    <path android:fillColor="#22C55E" android:pathData="M142,72 L148,72 L148,88 L142,88 Z" />
+</vector>
